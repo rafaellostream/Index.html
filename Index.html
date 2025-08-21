@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>b0n8s1</title>
+    <style>
+        /* CSS z oryginalnej strony */
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: monospace;
+            --tw-bg-opacity: 1;
+            background-color: rgb(0 0 0/var(--tw-bg-opacity));
+            --tw-text-opacity: 1;
+            color: rgb(255 255 255/var(--tw-text-opacity));
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace
+        }
+        .container {
+            margin: auto;
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            flex-direction: column;
+            padding: 1rem;
+        }
+        h1 {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700
+        }
+        a {
+            text-decoration-line: underline;
+            text-decoration-offset: 4px
+        }
+        .grid {
+            margin-top: 1.5rem;
+            display: grid;
+            gap: 1rem;
+            text-align: left;
+        }
+        @media (min-width: 640px) {
+            .grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+        }
+        .card {
+            display: flex;
+            flex-direction: column;
+            border-radius: .5rem;
+            border-width: 1px;
+            --tw-border-opacity: .1;
+            border-color: rgb(255 255 255/var(--tw-border-opacity));
+            padding: 1rem;
+        }
+        .card h2 {
+            font-weight: 700;
+        }
+        .card p {
+            margin-top: .5rem;
+            opacity: .7;
+        }
+        /* Dodatkowe style dla tła */
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIj48ZGVmcz48ZmlsdGVyIGlkPSJhIiB4PSIwIiB5PSIwIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZVR1cmJ1bGVuY2UgdHlwZT0iZnJhY3RhbE5vaXNlIiBiYXNlRnJlcXVlbmN5PSIuNyIgZ3JhZGllbnRUcmFuc2Zvcm09InNjYWxlKDUpIi8+PGZlU3BlY3VsYXJMaWdodGluZyBzdXJmYWNlU2NhbGU9IjEwIiBzcGVjdWxhckNvbnN0YW50PSIuNSIgc3BlY3VsYXJFeHBvbmVudD0iMjAiIGxpZ2h0aW5nLWNvbG9yPSIjYmJiIj48ZmVEaXN0YW50TGlnaHQgYXppbXV0aD0iMyIgZWxldmF0aW9uPSIxMDAiLz48L2ZlU3BlY3VsYXJMaWdodGluZz48L2ZpbHRlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iIzAwMCIvPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNiYmIiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iLjMiLz48L3N2Zz4=');
+            background-repeat: no-repeat;
+            background-size: cover;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h1>b0n8s1</h1>
+            <div class="grid">
+                <a href="https://github.com/b0n8s1" class="card">
+                    <h2>github ↗</h2>
+                    <p>zobacz moje projekty open source</p>
+                </a>
+                <a href="https://wersacrum.pl" class="card">
+                    <h2>wersacrum ↗</h2>
+                    <p>moje uslugi tworzenia stron internetowych</p>
+                </a>
+                <a href="https://sklep.wersacrum.pl" class="card">
+                    <h2>sklep wersacrum ↗</h2>
+                    <p>sklep z tanimi produktami cyfrowymi</p>
+                </a>
+                <a href="https://www.youtube.com/channel/UCqNIyyl2hCV2s5pY6A4s25Q" class="card">
+                    <h2>youtube ↗</h2>
+                    <p>moj kanal na yt</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
